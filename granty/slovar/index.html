@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Словарь грантовых терминов · Нейроблум</title>
+<meta name="claude:search" content="Словарь терминов по грантам и мерам поддержки: УГТ, МТК, РИД, акселератор, пилот, софинансирование и другие, с примерами для приложения когнитивных тренировок.">
+<meta name="robots" content="noindex">
+<style>
+  :root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#6b7280;--line:#e5e7eb;--ok:#0f7b3f;--okbg:#e7f6ed;--warn:#9a6700;--warnbg:#fff4d6;--no:#b42318;--nobg:#fde8e7;--acc:#2f5bd3}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+  .wrap{max-width:1040px;margin:0 auto;padding:28px 20px 60px}
+  header{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between;margin-bottom:18px}
+  h1{margin:0;font-size:26px;letter-spacing:-.01em}
+  .sub{color:var(--muted);margin-top:4px}
+  .verdict{padding:10px 14px;border-radius:10px;background:var(--okbg);color:var(--ok);font-weight:600}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:14px 0 22px}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+  .kpi b{display:block;font-size:20px}
+  .kpi span{color:var(--muted);font-size:13px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:820px){.grid{grid-template-columns:1fr}}
+  section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  section.full{grid-column:1/-1}
+  h2{font-size:16px;margin:0 0 10px;display:flex;gap:8px;align-items:center}
+  h2 i{font-style:normal;color:#fff;background:var(--acc);border-radius:6px;font-size:12px;padding:1px 7px}
+  ul{margin:0;padding-left:18px} li{margin:3px 0}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  td,th{border-top:1px solid var(--line);padding:6px 6px;text-align:left;vertical-align:top}
+  th{color:var(--muted);font-weight:500;border-top:none}
+  .tag{display:inline-block;border-radius:6px;padding:0 7px;font-size:12.5px;font-weight:600;white-space:nowrap}
+  .ok{background:var(--okbg);color:var(--ok)} .warn{background:var(--warnbg);color:var(--warn)} .no{background:var(--nobg);color:var(--no)}
+  a{color:var(--acc)}
+  .note{color:var(--muted);font-size:13px;margin-top:8px}
+  footer{color:var(--muted);font-size:12.5px;margin-top:20px}
+  dl{margin:0} dt{font-weight:700;margin-top:12px} dd{margin:2px 0 0 0;color:#333}
+  dt:first-child{margin-top:0}
+  .ex{color:var(--muted);font-size:13.5px}
+  input{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font:inherit;margin-bottom:16px}
+</style>
+</head>
+<body><div class="wrap">
+<header><div><h1>Словарь грантовых терминов</h1><div class="sub">Нейроблум · пополняется по ходу разбора свода</div></div></header>
+<input id="q" placeholder="Поиск по словарю…" oninput="f(this.value)">
+<div class="grid">
+<section class="full"><h2>Статусы и реестры</h2><dl>
+<div class="it"><dt>МТК — малая технологическая компания</dt><dd>Официальный статус по закону 478-ФЗ, реестр ведёт Минэкономразвития. Подтверждает, что компания технологическая: есть своя разработка и права на неё. Даёт +1 балл в конкурсах ФСИ, доступ к микрогрантам Сколково на прототип и испытания, возврат инвестору-физлицу до 50 % вложений, льготные кредиты. Экспертиза ФСИ — 67 876 ₽, статус на 3 года.</dd></div>
+<div class="it"><dt>Участник проекта «Сколково»</dt><dd>Статус по закону 244-ФЗ. Бесплатный. Даёт освобождение от НДС, налога на прибыль (на ОСНО), доступ к микро- и минигрантам, акселераторам, менторам.</dd></div>
+<div class="it"><dt>Усилитель заявки</dt><dd>Наш термин в своде: статус или опция, которая сама денег не даёт, но добавляет баллы и открывает другие меры (МТК, Сколково, реестр Москвы).</dd></div>
+<div class="it"><dt>МСП, микропредприятие</dt><dd>Субъект малого и среднего предпринимательства. Микро — до 15 сотрудников и до 120 млн ₽ выручки. Почти все гранты для стартапов требуют быть в реестре МСП.</dd></div>
+<div class="it"><dt>ИТ-аккредитация</dt><dd>Запись в реестре аккредитованных ИТ-компаний Минцифры: льготы по налогу на прибыль и взносам. Совмещать со Сколково надо считать с бухгалтером.</dd></div>
+<div class="it"><dt>ОКВЭД</dt><dd>Код вида деятельности в ЕГРЮЛ. У нас основной 62.01 (разработка ПО), есть 72.19 (научные исследования). Многие конкурсы требуют конкретные коды.</dd></div>
+</dl></section>
+<section class="full"><h2>Интеллектуальная собственность</h2><dl>
+<div class="it"><dt>РИД — результат интеллектуальной деятельности</dt><dd>Программа, база данных, изобретение, полезная модель, ноу-хау и т.п. Почти везде нужен свой РИД, оформленный на компанию: свидетельство или поданная заявка.</dd></div>
+<div class="it"><dt>Свидетельство на ПрЭВМ</dt><dd>Регистрация программы для ЭВМ в Роспатенте. Самый простой для нас РИД. Для МТК достаточно поданной заявки.</dd></div>
+<div class="it"><dt>Лицензия</dt><dd>Право пользоваться чужим РИД (например, F-Maze от РУДН). Для МТК и Сколково своим РИД не считается.</dd></div>
+</dl></section>
+<section class="full"><h2>Готовность продукта</h2><dl>
+<div class="it"><dt>УГТ / TRL — уровень готовности технологии</dt><dd>Шкала 1–9. 1–3 идея и обоснование; 4 лабораторный образец; 5 проверен на тестовой группе; 6 опытный образец целиком; 7 испытан в реальных условиях; 8 подтверждён, первые продажи или пилоты; 9 серийный продукт. Мы — примерно 6–7.</dd></div>
+<div class="it"><dt>Прототип / опытный образец</dt><dd>Работающая версия продукта для проверки и испытаний, ещё не финальная.</dd></div>
+<div class="it"><dt>Испытания</dt><dd>Проверка продукта по программе и методике, с актом или протоколом. Для грантов это подтверждение результата.</dd></div>
+<div class="it"><dt>Пилот (пилотный проект)</dt><dd>Пробное внедрение у реального заказчика на ограниченный срок: например, клиника даёт тренировки 50 пациентам. Итог — акт, отзыв, цифры, иногда договор.</dd></div>
+<div class="it"><dt>Внедрение</dt><dd>Запуск продукта в работу у заказчика: установка, обучение персонала, поддержка.</dd></div>
+</dl></section>
+<section class="full"><h2>Деньги и условия</h2><dl>
+<div class="it"><dt>Грант</dt><dd>Деньги безвозмездно и безвозвратно, но строго на цели договора, с отчётами. За нецелевое — возврат и штрафы.</dd></div>
+<div class="it"><dt>Микрогрант / минигрант</dt><dd>У Сколково: микро — 180 тыс.–1,5 млн ₽ (патенты, прототип, испытания); мини — до 10 млн ₽ (доращивание, внедрение).</dd></div>
+<div class="it"><dt>Софинансирование</dt><dd>Часть проекта, которую оплачивает сама компания или партнёр. Бюджетные деньги и другие гранты обычно не засчитываются.</dd></div>
+<div class="it"><dt>Компенсация / авансирование</dt><dd>Компенсация — сначала тратим свои, потом возвращают. Аванс — деньги дают до расходов.</dd></div>
+<div class="it"><dt>Нецелевое использование</dt><dd>Трата гранта не по смете и договору. Основание требовать деньги назад.</dd></div>
+<div class="it"><dt>Конвертируемый грант</dt><dd>Грант при условии, что инвестор получает опцион — право купить долю в компании.</dd></div>
+<div class="it"><dt>Опцион</dt><dd>Право (не обязанность) купить долю компании по оговорённым условиям.</dd></div>
+<div class="it"><dt>Возмещение инвестиций (бизнес-ангелы)</dt><dd>Программа Сколково: инвестору-физлицу возвращают до 50 % вложений в участника-МТК, до 20 млн ₽.</dd></div>
+<div class="it"><dt>Казначейский счёт</dt><dd>Счёт в Федеральном казначействе, через который идут некоторые гранты; тратить можно только по согласованию.</dd></div>
+</dl></section>
+<section class="full"><h2>Программы и участники</h2><dl>
+<div class="it"><dt>Акселератор</dt><dd>Программа для стартапов на 2–4 месяца: наставники, эксперты, встречи с корпорациями и инвесторами, итоговая защита. Учат основателей бизнесу, денег обычно не дают; команда живёт за свои.</dd></div>
+<div class="it"><dt>Ментор</dt><dd>Опытный практик, который бесплатно консультирует по конкретному запросу. У Сколково есть менторская программа.</dd></div>
+<div class="it"><dt>Fast Track</dt><dd>Консультационная программа Сколково для подготовки к защите заявки на статус участника.</dd></div>
+<div class="it"><dt>Индустриальный партнёр / квалифицированный заказчик</dt><dd>Компания, которая заинтересована в результате, участвует деньгами и принимает результат. В конкурсах РНФ и вузов часто обязательна.</dd></div>
+<div class="it"><dt>Площадка внедрения</dt><dd>Организация, где внедряют продукт: клиника, школа, центр. Нужна для минигранта на внедрение.</dd></div>
+<div class="it"><dt>Кластер (Сколково)</dt><dd>Отраслевое направление внутри Сколково, например кластер технологий долголетия: сводит разработчиков, клиники, лаборатории.</dd></div>
+</dl></section>
+<section class="full"><h2>Продукт и пользователи</h2><dl>
+<div class="it"><dt>UX-исследователь</dt><dd>Выясняет, как люди на самом деле пользуются продуктом: интервью, наблюдение, опросы, A/B-тесты, аналитика.</dd></div>
+<div class="it"><dt>UX-дизайнер</dt><dd>Проектирует сценарии и экраны: последовательность упражнений, подсказки, онбординг.</dd></div>
+<div class="it"><dt>UI-дизайнер</dt><dd>Отвечает за внешний вид: цвета, кнопки, шрифты, анимации.</dd></div>
+<div class="it"><dt>Геймдизайнер</dt><dd>Придумывает игровую механику: уровни, награды, прогрессию сложности.</dd></div>
+<div class="it"><dt>A/B-тест</dt><dd>Половине пользователей показывают вариант A, половине B, и сравнивают результат.</dd></div>
+</dl></section>
+<section class="full"><h2>Фонды и органы</h2><dl>
+<div class="it"><dt>ФСИ</dt><dd>Фонд содействия инновациям (fasie.ru): «Старт», «Развитие», экспертиза МТК.</dd></div>
+<div class="it"><dt>РНФ</dt><dd>Российский научный фонд (rscf.ru): гранты научным коллективам.</dd></div>
+<div class="it"><dt>Фонд «Сколково»</dt><dd>Оператор проекта «Сколково» (sk.ru): статус участника, микро- и минигранты.</dd></div>
+<div class="it"><dt>РФРИТ</dt><dd>Российский фонд развития информационных технологий: гранты на внедрение отечественного ПО.</dd></div>
+<div class="it"><dt>МИК</dt><dd>Московский инновационный кластер: меры поддержки Москвы.</dd></div>
+<div class="it"><dt>АС Фонд-М, ИАС РНФ, Электронный бюджет</dt><dd>Системы подачи заявок: ФСИ, РНФ и госсубсидий (в том числе минигрантов Сколково).</dd></div>
+</dl></section>
+</div>
+<footer>Обновлено 17.12.2026. <a href="../../">Все карточки</a></footer>
+</div>
+<script>function f(s){s=s.toLowerCase();document.querySelectorAll('.it').forEach(e=>e.style.display=e.textContent.toLowerCase().includes(s)?'':'none');document.querySelectorAll('section').forEach(x=>x.style.display=[...x.querySelectorAll('.it')].some(e=>e.style.display!=='none')?'':'none')}</script>
+</body></html>
