@@ -10,7 +10,7 @@
   :root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#6b7280;--line:#e5e7eb;--ok:#0f7b3f;--okbg:#e7f6ed;--warn:#9a6700;--warnbg:#fff4d6;--no:#b42318;--nobg:#fde8e7;--acc:#2f5bd3}
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
-  .wrap{max-width:1040px;margin:0 auto;padding:28px 20px 60px}
+  .wrap{max-width:1440px;margin:0 auto;padding:28px 20px 60px}
   header{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between;margin-bottom:18px}
   h1{margin:0;font-size:26px;letter-spacing:-.01em}
   .sub{color:var(--muted);margin-top:4px}
@@ -27,6 +27,7 @@
   h2 i{font-style:normal;color:#fff;background:var(--acc);border-radius:6px;font-size:12px;padding:1px 7px}
   ul{margin:0;padding-left:18px} li{margin:3px 0}
   table{width:100%;border-collapse:collapse;font-size:14px}
+  table.zayav{table-layout:fixed}
   td,th{border-top:1px solid var(--line);padding:6px 6px;text-align:left;vertical-align:top}
   th{color:var(--muted);font-weight:500;border-top:none}
   .tag{display:inline-block;border-radius:6px;padding:0 7px;font-size:12.5px;font-weight:600;white-space:nowrap}
@@ -38,7 +39,7 @@
 <style id="th-hl">th{background:#e8edfb!important;color:#1d2330!important;font-weight:700!important;border-bottom:2px solid #2f5bd3!important;padding:8px 6px!important}thead th,tr:first-child th{position:sticky;top:38px;z-index:5}</style>
 </head>
 <body>
-<nav class="back" style="position:sticky;top:0;z-index:10;display:block;max-width:1040px;margin:0 auto;padding:10px 20px;font:600 14px/1.4 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;background:rgba(246,247,249,.94)"><a href="https://artpalmzh.github.io/Claude.202612/" style="color:#2f5bd3;text-decoration:none">Нейроблум</a> <span style="color:#9ca3af">›</span> <a href="https://artpalmzh.github.io/Claude.202612/granty/" style="color:#2f5bd3;text-decoration:none">Гранты</a> <span style="color:#9ca3af">›</span> <a href="https://artpalmzh.github.io/Claude.202612/granty/start-1/" style="color:#2f5bd3;text-decoration:none">← ФСИ — «Старт-1»</a></nav><div class="wrap">
+<nav class="back" style="position:sticky;top:0;z-index:10;display:block;max-width:1440px;margin:0 auto;padding:10px 20px;font:600 14px/1.4 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;background:rgba(246,247,249,.94)"><a href="https://artpalmzh.github.io/Claude.202612/" style="color:#2f5bd3;text-decoration:none">Нейроблум</a> <span style="color:#9ca3af">›</span> <a href="https://artpalmzh.github.io/Claude.202612/granty/" style="color:#2f5bd3;text-decoration:none">Гранты</a> <span style="color:#9ca3af">›</span> <a href="https://artpalmzh.github.io/Claude.202612/granty/start-1/" style="color:#2f5bd3;text-decoration:none">← ФСИ — «Старт-1»</a></nav><div class="wrap">
 
 <header>
   <div>
@@ -64,9 +65,9 @@
     <tr><td>1</td><td>Проверить условия: ООО ≤ 2 лет (до 07.05.2028), ОКВЭД 72.1х (у нас 72.19), микро/малое в реестре МСП, ранее не получали деньги ФСИ, директор и научный руководитель не участвуют в других заявках и проектах ФСИ</td><td>rmsp.nalog.ru, выписка ЕГРЮЛ</td><td>Тема</td><td><span class="tag warn">МСП проверить</span></td></tr>
     <tr><td>2</td><td>Выбрать тему НИОКР и лот (<b>Н1. Цифровые технологии</b>)</td><td>встреча</td><td>Тема, Евгения, научный руководитель</td><td><span class="tag no">нет</span></td></tr>
     <tr><td>3</td><td>Зарегистрировать ООО в АС Фонд-М, создать заявку на «Старт-1» (одна заявка во всех конкурсах ФСИ одновременно)</td><td>online.fasie.ru</td><td>Тема</td><td><span class="tag no">нет</span></td></tr>
-    <tr><td>4</td><td>Заполнить анкету проекта: описание, задел, рынок и сегменты, конкуренты, бизнес-модель (триал 2 недели, затем 499 ₽/мес), команда, план коммерциализации</td><td>АС Фонд-М, интерактивные формы</td><td>Тема + Claude (черновики)</td><td><span class="tag warn">частично</span></td></tr>
-    <tr><td>5</td><td><b>Проект ТЗ на НИОКР</b> — с числовыми и качественными параметрами результата (обязательный)</td><td>АС Фонд-М</td><td>научный руководитель + Claude</td><td><span class="tag no">нет</span></td></tr>
-    <tr><td>6</td><td><b>Проект календарного плана</b> — 2 этапа (обязательный; черновик — раздел 3)</td><td>АС Фонд-М</td><td>научный руководитель + Claude</td><td><span class="tag no">нет</span></td></tr>
+    <tr><td>4</td><td>Заполнить анкету проекта: описание, задел, рынок и сегменты, конкуренты, бизнес-модель (триал 2 недели, затем 499 ₽/мес), команда, план коммерциализации</td><td>АС Фонд-М, интерактивные формы</td><td>Тема</td><td><span class="tag warn">частично</span></td></tr>
+    <tr><td>5</td><td><b>Проект ТЗ на НИОКР</b> — с числовыми и качественными параметрами результата (обязательный)</td><td>АС Фонд-М</td><td>научный руководитель</td><td><span class="tag no">нет</span></td></tr>
+    <tr><td>6</td><td><b>Проект календарного плана</b> — 2 этапа (обязательный; черновик — раздел 3)</td><td>АС Фонд-М</td><td>научный руководитель</td><td><span class="tag no">нет</span></td></tr>
     <tr><td>7</td><td><b>Допустимые направления расходов</b> (обязательный). В «Старт» на этапе заявки можно заполнить только поле «Оплата работ сторонних организаций» — перечень работ подрядчиков <b>без стоимости</b>; полная смета — при заключении договора. Внутреннюю смету (раздел 4) держим для обоснования суммы</td><td>АС Фонд-М</td><td>Тема</td><td><span class="tag no">нет</span></td></tr>
     <tr><td>8</td><td><b>Заявление</b> по форме Прил. 2 — заполнить, подписать, отсканировать в цвете целиком в один PDF (обязательный; раздел 2)</td><td>скан → АС Фонд-М</td><td>Тема</td><td><span class="tag no">нет</span></td></tr>
     <tr><td>9</td><td>Рекомендуемые документы (влияют на баллы), каждый — отдельный PDF с понятным названием: заявка/свидетельство на ПО 2026600118; штатное расписание, дипломы, резюме, портфолио команды; 2–3 письма заинтересованности; публикации за 2–3 года; выписка о статусе МТК; подтверждения взаимодействия с институтами развития («Сколково», МИК)</td><td>АС Фонд-М</td><td>Тема, Евгения</td><td><span class="tag warn">частично</span></td></tr>
@@ -77,19 +78,20 @@
 
 <section class="full">
   <h2><i>2</i>Заявление (Приложение 2): что вписать, по порядку</h2>
-  <table>
+  <table class="zayav">
+    <colgroup><col style="width:4%"><col style="width:28%"><col><col style="width:16%"></colgroup>
     <tr><th>#</th><th>Поле формы</th><th>Что пишем</th><th>Статус</th></tr>
-    <tr><td>0</td><td>Шапка</td><td>Рекомендуется на бланке ООО с датой и исходящим номером. Адресат: «В Фонд содействия инновациям»</td><td><span class="tag warn">бланк — сделать</span></td></tr>
-    <tr><td>1</td><td>Полное и сокращённое наименование с ОПФ, ИНН</td><td>Общество с ограниченной ответственностью «…» (ООО «…») — точно как в ЕГРЮЛ; ИНН ООО</td><td><span class="tag ok">из ЕГРЮЛ</span></td></tr>
-    <tr><td>2</td><td>«В лице …»</td><td>Должность и ФИО руководителя: «генерального директора [ФИО полностью]»</td><td><span class="tag ok">есть</span></td></tr>
-    <tr><td>3</td><td>Тема НИОКР</td><td>Формулировка темы, совпадающая с ТЗ. Пример: «Разработка цифровой батареи оценки когнитивных функций с адаптивной сложностью и её валидация на выборке пользователей»</td><td><span class="tag no">выбрать</span></td></tr>
-    <tr><td>4</td><td>Лот</td><td>«Н1. Цифровые технологии» (сверить перечень лотов в новой очереди)</td><td><span class="tag ok">да</span></td></tr>
+    <tr><td>0</td><td>Шапка</td><td>Бланк ООО, дата, исх. №. Кому: «В Фонд содействия инновациям»</td><td><span class="tag warn">бланк — сделать</span></td></tr>
+    <tr><td>1</td><td>Полное и сокращённое наименование с ОПФ, ИНН</td><td>ООО «…» полностью и кратко, как в ЕГРЮЛ; ИНН</td><td><span class="tag ok">из ЕГРЮЛ</span></td></tr>
+    <tr><td>2</td><td>«В лице …»</td><td>«генерального директора [ФИО полностью]»</td><td><span class="tag ok">есть</span></td></tr>
+    <tr><td>3</td><td>Тема НИОКР</td><td>Как в ТЗ. Пример: «Разработка цифровой батареи оценки когнитивных функций с адаптивной сложностью»</td><td><span class="tag no">выбрать</span></td></tr>
+    <tr><td>4</td><td>Лот</td><td>«Н1. Цифровые технологии» (сверить в новой очереди)</td><td><span class="tag ok">да</span></td></tr>
     <tr><td>5</td><td>Таблица, п. 1 — запрашиваемая сумма гранта, млн ₽</td><td><b>5,0</b></td><td><span class="tag ok">решено</span></td></tr>
     <tr><td>6</td><td>Таблица, п. 2 — срок выполнения НИОКР, мес.</td><td><b>12</b></td><td><span class="tag ok">решено</span></td></tr>
-    <tr><td>7</td><td>Таблица, п. 3.1 — руководитель: ФИО, мобильный, e-mail</td><td>Генеральный директор; рабочий e-mail ООО</td><td><span class="tag ok">есть</span></td></tr>
-    <tr><td>8</td><td>Таблица, п. 3.2 — научный руководитель: ФИО, мобильный, e-mail</td><td>Не директор; не участвует в других заявках и проектах ФСИ. Кандидат — Толченникова В. В. (проверить)</td><td><span class="tag warn">проверить</span></td></tr>
-    <tr><td>9</td><td>Подтверждения «а»–«е» (печатный текст формы)</td><td>Прочитать и убедиться, что всё правда: (а) не нарушены права третьих лиц на РИД; (б) сведения достоверны; (в) <b>работы не финансировались ранее и сейчас из других источников</b> — развести с НИР РУДН и сметой «Сколково»; (г) нет связи с региональными представителями ФСИ; (д) гражданское назначение, нет гостайны; (е) <b>микро/малое предприятие в реестре МСП</b></td><td><span class="tag warn">«в» и «е» проверить</span></td></tr>
-    <tr><td>10</td><td>Подпись, расшифровка, М.П.</td><td>Подпись генерального директора, «Фамилия И. О.», печать (если у ООО есть печать)</td><td>—</td></tr>
+    <tr><td>7</td><td>Таблица, п. 3.1 — руководитель: ФИО, мобильный, e-mail</td><td>Гендиректор, рабочий e-mail ООО</td><td><span class="tag ok">есть</span></td></tr>
+    <tr><td>8</td><td>Таблица, п. 3.2 — научный руководитель: ФИО, мобильный, e-mail</td><td>Не директор, не в других проектах ФСИ. Кандидат — Толченникова В. В.</td><td><span class="tag warn">проверить</span></td></tr>
+    <tr><td>9</td><td>Подтверждения «а»–«е» (печатный текст формы)</td><td>Проверить, что всё правда. Особенно: (в) <b>нет другого финансирования</b> — развести с НИР РУДН и «Сколково»; (е) <b>МСП в реестре</b></td><td><span class="tag warn">«в» и «е» проверить</span></td></tr>
+    <tr><td>10</td><td>Подпись, расшифровка, М.П.</td><td>Подпись гендиректора, «Фамилия И. О.», печать (если есть)</td><td>—</td></tr>
   </table>
   <div class="note">Абзац о создании нового юрлица — для заявителей-физлиц, нас не касается. Форма — стр. 21–22 положения; в новой очереди поменяется номер очереди, остальное, скорее всего, то же.</div>
 </section>
@@ -129,7 +131,7 @@
     <li>Научный руководитель: Толченникова или другой человек; не занят в других заявках ФСИ.</li>
     <li>Четверо в команде НИОКР и их ставки; кто из них уже в штате.</li>
     <li>Внешняя организация для испытаний (РУДН — только если это не дублирует действующий договор НИР).</li>
-    <li>Кто пишет ТЗ и календарный план (Claude готовит черновики после выбора темы).</li>
+    <li>Кто пишет ТЗ и календарный план (черновики — после выбора темы).</li>
   </ol>
 </section>
 </div>
