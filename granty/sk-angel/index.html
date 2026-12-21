@@ -154,6 +154,78 @@
   <div class="note">Всё, что инвестор внесёт до шагов 2–3, не возмещается. Сумма запросов инвестора не может быть больше суммы, заявленной в нашей смете. Оформление — с корпоративным юристом и нотариусом; учёт вкладов на АУСН — уточнить у бухгалтера.</div>
 </section>
 
+<style>
+  .gantt{display:grid;grid-template-columns:210px repeat(11,1fr);font-size:12.5px;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:6px 0 4px}
+  .gantt>div{border-top:1px solid var(--line);padding:5px 4px;min-height:30px}
+  .gantt .gh{background:#e8edfb;font-weight:700;text-align:center;border-top:none;border-bottom:2px solid #2f5bd3;color:#1d2330}
+  .gantt .gl{font-weight:600;background:#fafbfc;border-right:1px solid var(--line)}
+  .gantt .bar{border-radius:6px;margin:2px 0;padding:3px 6px;font-weight:600;color:#fff;font-size:12px;line-height:1.25}
+  .b-prep{background:#8a94a6}.b-st{background:#2f5bd3}.b-doc{background:#7a5af8}.b-mon{background:#0f7b3f}.b-pay{background:#d97706}.b-rep{background:#64748b}
+  .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:10px 0}
+  .flow div{flex:1 1 150px;background:#f3f5fb;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:13.5px}
+  .flow b{display:block;font-size:15px}
+  @media(max-width:820px){.gantt{grid-template-columns:120px repeat(11,1fr);font-size:11px}}
+</style>
+<section class="full">
+  <h2><i>8</i>Календарь: статус в апреле 2027, один инвестор на 20 млн ₽</h2>
+  <p>Условный пример. Допущения: статус участника «Сколково» — в середине апреля 2027; инвестор найден заранее, у него было не меньше ~10 млн ₽ НДФЛ за 2024–2026 годы; бюджет программы на 2027 год не исчерпан. Сроки Фонда — по регламенту 105-Пр, рабочие дни; наши сроки (юрист, нотариус, ЕГРЮЛ) — оценка.</p>
+
+  <div class="gantt">
+    <div class="gh">Этап</div><div class="gh">Янв</div><div class="gh">Фев</div><div class="gh">Мар</div><div class="gh">Апр</div><div class="gh">Май</div><div class="gh">Июн</div><div class="gh">Июл</div><div class="gh">Авг</div><div class="gh">Сен</div><div class="gh">Окт</div><div class="gh">Ноя</div>
+
+    <div class="gl">0. Подготовка: ПО в Роспатент, поиск инвестора, проверка его НДФЛ</div>
+    <div style="grid-column:2/5"><div class="bar b-prep">заранее, до статуса</div></div><div style="grid-column:5/13"></div>
+
+    <div class="gl">1. Статус участника «Сколково»</div>
+    <div style="grid-column:2/5"></div><div style="grid-column:5/6"><div class="bar b-st">★ статус</div></div><div style="grid-column:6/13"></div>
+
+    <div class="gl">2. Статус МТК (экспертиза ФСИ 7–30 дн.)</div>
+    <div style="grid-column:2/5"></div><div style="grid-column:5/7"><div class="bar b-st">заявка → МТК</div></div><div style="grid-column:7/13"></div>
+
+    <div class="gl">3. Инвестор входит с долей 5 %, корпоративный договор</div>
+    <div style="grid-column:2/5"></div><div style="grid-column:5/7"><div class="bar b-doc">юрист, нотариус, ЕГРЮЛ</div></div><div style="grid-column:7/13"></div>
+
+    <div class="gl">4. Наша смета на 20 млн → заключение (действует 1 год) → договор с Фондом</div>
+    <div style="grid-column:2/6"></div><div style="grid-column:6/8"><div class="bar b-doc">≈ 2–3 недели</div></div><div style="grid-column:8/13"></div>
+
+    <div class="gl">5. Запрос инвестора → решение о соответствии</div>
+    <div style="grid-column:2/7"></div><div style="grid-column:7/8"><div class="bar b-doc">≈ 1 нед.</div></div><div style="grid-column:8/13"></div>
+
+    <div class="gl">6. Инвестор вносит 20 млн вкладами в имущество (окно 3 мес.)</div>
+    <div style="grid-column:2/8"></div><div style="grid-column:8/11"><div class="bar b-mon">7 млн · 7 млн · 6 млн</div></div><div style="grid-column:11/13"></div>
+
+    <div class="gl">7. Документы о вкладах → договор → выплата инвестору до 10 млн</div>
+    <div style="grid-column:2/11"></div><div style="grid-column:11/12"><div class="bar b-pay">10 млн ₽</div></div><div style="grid-column:12/13"></div>
+
+    <div class="gl">8. Тратим по смете, отчитываемся</div>
+    <div style="grid-column:2/8"></div><div style="grid-column:8/13"><div class="bar b-rep">до 3 лет по смете →</div></div>
+  </div>
+  <div class="note">Если инвестор внесёт все 20 млн одним платежом сразу после решения (в июле), выплата придёт примерно в августе 2027.</div>
+
+  <table style="margin-top:12px">
+    <tr><th>Когда</th><th>Шаг</th><th>Кто делает</th><th>Срок</th><th>Что на выходе</th></tr>
+    <tr><td>Янв–мар 2027</td><td>Подать заявку на регистрацию программы (нужна для МТК). Найти инвестора, договориться об условиях. Проверить, что его НДФЛ за 2024–2026 не меньше 10 млн ₽ (иначе возмещение будет меньше). Подготовить проект корпоративного договора.</td><td>Мы, инвестор, юрист</td><td>2–3 мес.</td><td>Инвестор готов, документы в работе. <b>Денег пока не вносит.</b></td></tr>
+    <tr><td>Середина апреля</td><td>Получаем статус участника «Сколково».</td><td>Фонд</td><td>—</td><td>Можно идти в программу (не позже 5 лет со статуса).</td></tr>
+    <tr><td>Апрель–май</td><td>Заявка на статус МТК (экспертиза ФСИ 67 876 ₽).</td><td>Мы → ФСИ</td><td>7–30 дн.</td><td>Статус МТК «стартап». Без него в программу нельзя.</td></tr>
+    <tr><td>Апрель–май</td><td>Инвестор получает 5 % (небольшое увеличение уставного капитала или покупка у собственника). В уставе и корпоративном договоре: обязанность вносить вклады в имущество по графику, неустойка, опцион на выкуп доли.</td><td>Собственник, инвестор, юрист, нотариус</td><td>2–4 нед.</td><td>Инвестор — участник ООО с 5 % (до вложения можно не больше 15 %). Эти деньги Фонд не возмещает.</td></tr>
+    <tr><td>Начало июня</td><td>Подаём смету расходов на 20 млн ₽ (на срок до 3 лет; никаких выплат инвестору и его людям).</td><td>Мы → Фонд</td><td>≈ 7 раб. дн.</td><td>Положительное заключение. <b>Действует 1 год</b> — до июня 2028.</td></tr>
+    <tr><td>Июнь</td><td>Согласуем и подписываем договор с Фондом о порядке расходования.</td><td>Мы, Фонд</td><td>≈ 1 нед.</td><td>Договор подписан.</td></tr>
+    <tr><td>Конец июня – начало июля</td><td>Инвестор подаёт запрос на 20 млн ₽.</td><td>Инвестор → Фонд</td><td>≈ 5 раб. дн.</td><td>Решение о соответствии. <b>Отсюда 3 месяца</b> на вложение — до начала октября.</td></tr>
+    <tr><td>Июль–сентябрь</td><td>Инвестор вносит 20 млн ₽ вкладами в имущество, например тремя платежами 7 + 7 + 6 млн.</td><td>Инвестор → ООО</td><td>до 3 мес.</td><td>20 млн ₽ на нашем счёте.</td></tr>
+    <tr><td>Октябрь</td><td>Инвестор подаёт документы о вложении (решение участников, платёжки) и подписывает договор с Фондом.</td><td>Инвестор → Фонд</td><td>≈ 2–3 нед.</td><td>Договор о возмещении.</td></tr>
+    <tr><td>Октябрь–ноябрь</td><td>Фонд перечисляет возмещение.</td><td>Фонд → инвестор</td><td>до 10 дн. после договора</td><td><b>До 10 млн ₽ инвестору</b> (50 %, в пределах его НДФЛ).</td></tr>
+    <tr><td>С июля 2027 и дальше</td><td>Тратим 20 млн по смете, сдаём отчёты Фонду.</td><td>Мы</td><td>по смете, до 3 лет</td><td>Отчёты приняты. Вернуть деньги инвестору нельзя — Фонд потребует возмещение обратно.</td></tr>
+  </table>
+
+  <div class="flow">
+    <div><b>Инвестор</b>вложил 20 млн ₽ в компанию</div>
+    <div><b>Фонд «Сколково»</b>вернул ему до 10 млн ₽</div>
+    <div><b>Итог для инвестора</b>5 % доли и 20 млн в компании за свои ~10 млн ₽ (+ цена входа в 5 %)</div>
+    <div><b>Итог для нас</b>20 млн ₽ на развитие по смете</div>
+  </div>
+  <div class="note">Главные риски сроков: МТК (нужна регистрация программы и отчётность), нотариус и ЕГРЮЛ при входе инвестора, остаток бюджета программы на 2027 год. Если что-то сдвигается — сдвигается весь график, но заключение по смете живёт год, так что запас есть. Заключение по смете можно использовать и для второго инвестора, пока сумма запросов не больше сметы.</div>
+</section>
+
 </div>
 <footer>Источники: sk.ru — страница программы и новость от 26.06.2025; ComNews 08.06.2026 (бюджет 2026); Spark-блог «Сколково» (итоги 2025). Регламент Фонда (приказ № 105-Пр от 14.05.2025) — разобран в разделе 5. Проверено 21.12.2026.</footer>
 </div>
