@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Уровни готовности Нейроблум — TRL, MRL, IRL, CRL</title>
+<meta name="claude:search" content="Текущие оценки Нейроблум по шкалам готовности TRL, MRL, IRL, CRL на дату, все уровни каждой шкалы с расшифровкой по методикам ФСИ, история изменений.">
+<meta name="robots" content="noindex">
+<style>
+  :root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#6b7280;--line:#e5e7eb;--ok:#0f7b3f;--okbg:#e7f6ed;--warn:#9a6700;--warnbg:#fff4d6;--no:#b42318;--nobg:#fde8e7;--acc:#2f5bd3}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+  .wrap{max-width:1300px;margin:0 auto;padding:28px 20px 60px}
+  header{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between;margin-bottom:18px}
+  h1{margin:0;font-size:26px;letter-spacing:-.01em}
+  .sub{color:var(--muted);margin-top:4px}
+  .verdict{padding:10px 14px;border-radius:10px;background:var(--okbg);color:var(--ok);font-weight:600}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:14px 0 22px}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+  .kpi b{display:block;font-size:20px}
+  .kpi span{color:var(--muted);font-size:13px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:820px){.grid{grid-template-columns:1fr}}
+  section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  section.full{grid-column:1/-1}
+  h2{font-size:16px;margin:0 0 10px;display:flex;gap:8px;align-items:center}
+  h2 i{font-style:normal;color:#fff;background:var(--acc);border-radius:6px;font-size:12px;padding:1px 7px}
+  ul{margin:0;padding-left:18px} li{margin:3px 0}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  table.zayav{table-layout:fixed}
+  td,th{border-top:1px solid var(--line);padding:6px 6px;text-align:left;vertical-align:top}
+  th{color:var(--muted);font-weight:500;border-top:none}
+  .tag{display:inline-block;border-radius:6px;padding:0 7px;font-size:12.5px;font-weight:600;white-space:nowrap}
+  .ok{background:var(--okbg);color:var(--ok)} .warn{background:var(--warnbg);color:var(--warn)} .no{background:var(--nobg);color:var(--no)}
+  a{color:var(--acc)}
+  .note{color:var(--muted);font-size:13px;margin-top:8px}
+  footer{color:var(--muted);font-size:12.5px;margin-top:20px}
+</style>
+<style id="th-hl">th{background:#e8edfb!important;color:#1d2330!important;font-weight:700!important;border-bottom:2px solid #2f5bd3!important;padding:8px 6px!important}thead th,tr:first-child th{position:sticky;top:38px;z-index:5}</style>
+<style>tr.me td{background:#e7f6ed;font-weight:600} tr.me td:first-child{border-left:4px solid #0f7b3f} td.n{width:42px;text-align:center;font-weight:700} .big{font-size:30px;font-weight:800;color:#0f7b3f}</style></head>
+<body>
+<nav class="back" style="position:sticky;top:0;z-index:10;display:block;max-width:1300px;margin:0 auto;padding:10px 20px;font:600 14px/1.4 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;background:rgba(246,247,249,.94)"><a href="https://artpalmzh.github.io/Claude.202612/" style="color:#2f5bd3;text-decoration:none">Нейроблум</a> <span style="color:#9ca3af">›</span> <a href="https://artpalmzh.github.io/Claude.202612/granty/" style="color:#2f5bd3;text-decoration:none">← Гранты</a></nav><div class="wrap">
+<header><div><h1>Уровни готовности Нейроблум</h1>
+<div class="sub">Наши текущие оценки по шкалам TRL, MRL, IRL, CRL и все варианты с расшифровкой · по методикам ФСИ из формы АС Фонд-М · оценки на <b>22.12.2026</b>, согласованы с генеральным директором</div></div>
+<div class="verdict">Использовать одинаково во всех заявках</div></header>
+<div class="kpis">
+<div class="kpi"><span>TRL · технология</span><b class="big">7</b><span>из 9</span></div>
+<div class="kpi"><span>MRL · рынок</span><b class="big">4</b><span>из 9</span></div>
+<div class="kpi"><span>IRL · инвестиции</span><b class="big">3</b><span>из 9</span></div>
+<div class="kpi"><span>CRL · команда</span><b class="big">3</b><span>из 7</span></div>
+</div>
+<div class="grid">
+<section class="full"><h2><i>1</i>Сводка на 22.12.2026</h2>
+<table><thead><tr><th>Шкала</th><th>Что измеряет</th><th>Уровень</th><th>Почему</th><th>Что поднимет</th></tr></thead><tbody>
+<tr><td><b>TRL</b> Technology Readiness Level</td><td>техническая готовность продукта</td><td class="n">7</td><td>Приложение работает у реальных и платящих пользователей с октября 2026. До 8 не дотягиваем: впереди доработка по обратной связи, 2 упражнения «Эмоций» в разработке, актов испытаний нет.</td><td>стабильная версия + акт приёмочных испытаний → 8</td></tr>
+<tr><td><b>MRL</b> Market Readiness Level</td><td>изученность и подтверждённость рынка</td><td class="n">4</td><td>Обратная связь есть, ценность подтверждена, есть первые платящие. Но параметры спроса не подтверждены: оплаты слабые. Уточнение продукта по обратной связи — наша следующая задача.</td><td>рост конверсии в оплату после доработки → 5</td></tr>
+<tr><td><b>IRL</b> Investment Readiness Level</td><td>стадия финансирования</td><td class="n">3</td><td>Финансирование из собственных средств. Для 4 нужен детальный прогноз выручки по каналам и MRL 5.</td><td>прогноз выручки по каналам + MRL 5 → 4</td></tr>
+<tr><td><b>CRL</b> Corporate Readiness Level</td><td>зрелость команды и управления</td><td class="n">3</td><td>Команда и внешняя поддержка (НИИ развития мозга и высших достижений РУДН) есть, не хватает бизнес-компетенций.</td><td>продакт с опытом коммерциализации в команде → 4</td></tr>
+</tbody></table>
+<div class="note">Главное правило: уровни идут лестницей, перепрыгнуть нельзя. Уровни должны совпадать между собой и с текстами заявки: эксперт их сверяет. Позиционирование: продукт запущен, первые платящие есть, сейчас собираем обратную связь и аналитику и дорабатываем продукт до коммерческого успеха.</div></section>
+<section class="full"><h2><i>2</i>TRL — технологическая готовность (1–9)</h2>
+<table><thead><tr><th>#</th><th>Формулировка методики (кратко)</th><th>Как читаем для приложения (наша трактовка)</th></tr></thead><tbody><tr><td class="n">1</td><td>Сформулирована фундаментальная концепция, обоснована полезность</td><td>идея, научная основа</td></tr><tr><td class="n">2</td><td>Определены области применения и критические элементы технологии</td><td>концепция продукта, ТЗ</td></tr><tr><td class="n">3</td><td>Получен макетный образец, продемонстрированы ключевые характеристики</td><td>прототип ключевой функции</td></tr><tr><td class="n">4</td><td>Лабораторный образец и стенд, испытаны базовые функции</td><td>работающий прототип у команды</td></tr><tr><td class="n">5</td><td>Экспериментальный образец в реальном масштабе, условия близкие к реальным</td><td>альфа/бета на тестовых пользователях</td></tr><tr><td class="n">6</td><td>Полнофункциональный образец на пилотной линии, характеристики подтверждены в условиях, близких к реальным</td><td>MVP со всеми функциями, пилот</td></tr><tr class="me"><td class="n">7</td><td>Испытания опытно-промышленного образца в реальных условиях эксплуатации; решается вопрос о серийном запуске</td><td>продукт у реальных пользователей, версия ещё не окончательная</td></tr><tr><td class="n">8</td><td>Работоспособность окончательно подтверждена, опытное производство и сертификация; разработка завершена</td><td>финальная версия, есть акты приёмочных испытаний</td></tr><tr><td class="n">9</td><td>Продукт отвечает всем требованиям и выпускается серийно</td><td>зрелый продукт, стабильные массовые продажи</td></tr></tbody></table>
+<div class="note">Шкала придумана NASA в 1970-х для «железа» (макет, стенд, пилотная линия, серия). В России — ГОСТ Р 58048-2017. Для ПО её приходится переводить: колонка справа — наша трактовка, не официальная.</div></section>
+<section class="full"><h2><i>3</i>MRL — рыночная готовность (1–9)</h2>
+<table><thead><tr><th>#</th><th>Что требуется</th></tr></thead><tbody><tr><td class="n">1</td><td>Определён целевой рынок и области применения, базовое исследование рынка</td></tr><tr><td class="n">2</td><td>Определены потребители и их проблемы, конкуренты, базовая бизнес-модель и предмет продажи</td></tr><tr><td class="n">3</td><td>Выделены клиентские сегменты, ценностные предложения (гипотезы), базовые каналы продаж</td></tr><tr class="me"><td class="n">4</td><td>Обратная связь потребителей подтвердила проблему или ценностное предложение</td></tr><tr><td class="n">5</td><td>Подтверждены параметры спроса, продукт уточнён по обратной связи, первое взаимодействие с клиентами</td></tr><tr><td class="n">6</td><td>Предварительные договорённости с контрагентами, переговоры с потребителями, рекомендательные письма (B2C)</td></tr><tr><td class="n">7</td><td>Первые продажи или пилотные внедрения (B2B)</td></tr><tr><td class="n">8</td><td>Продажи рыночным потребителям, безубыточность продаж по каналам</td></tr><tr><td class="n">9</td><td>Масштабирование продаж, выполнение бизнес-плана</td></tr></tbody></table>
+<div class="note">В промышленности MRL часто значит Manufacturing (готовность производства). В формах ФСИ это именно рыночная готовность.</div></section>
+<section class="full"><h2><i>4</i>IRL — инвестиционная готовность (1–9)</h2>
+<table><thead><tr><th>#</th><th>Стадия</th><th>Что требуется</th><th>Нужен MRL</th></tr></thead><tbody><tr><td class="n">1</td><td>FFF</td><td>Оценка рынка, конкурентный анализ, первые цифры бизнес-плана, стратегия защиты ИС</td><td>MRL 1</td></tr><tr><td class="n">2</td><td>FFF</td><td>Привлечены деньги на MVP, начата активная операционная деятельность</td><td>MRL 1</td></tr><tr class="me"><td class="n">3</td><td>Pre-Seed</td><td>Инвесторы подтвердили интерес к продолжению финансирования, либо финансирование из собственных средств</td><td>—</td></tr><tr><td class="n">4</td><td>Pre-Seed</td><td>Детальный прогноз выручки по сегментам и каналам продаж; решены вопросы ИС, определены сертификаты</td><td>MRL 5</td></tr><tr><td class="n">5</td><td>Pre-Seed</td><td>Первая положительная реакция рынка: B2C — первые продажи, B2B — письма от заказчиков</td><td>MRL 7</td></tr><tr><td class="n">6</td><td>Seed</td><td>B2C — оптимизация экономики каналов продаж, B2B — пилотные внедрения</td><td>MRL 8</td></tr><tr><td class="n">7</td><td>Seed – Round A</td><td>B2C — каналы окупаются, B2B — реальные продажи; инвестиции на масштабирование</td><td>—</td></tr><tr><td class="n">8</td><td>Round A</td><td>Устойчивые продажи в России, первые продажи за рубежом</td><td>MRL 9</td></tr><tr><td class="n">9</td><td>Round B, Pre-IPO</td><td>Масштабирование за рубежом, возможность выхода первых инвесторов</td><td>—</td></tr></tbody></table>
+<div class="note">FFF — деньги основателей, семьи и знакомых (friends, family, fools). Pre-Seed — первые деньги на запуск. Seed — посевной раунд. Round A/B — венчурные раунды.</div></section>
+<section class="full"><h2><i>5</i>CRL — корпоративная готовность (1–7)</h2>
+<table><thead><tr><th>#</th><th>Что требуется</th></tr></thead><tbody><tr><td class="n">1</td><td>Нет проектной команды: роли не закреплены, нет базовых компетенций (технология и бизнес)</td></tr><tr><td class="n">2</td><td>Команда есть, но нет полного набора компетенций и нет внешней поддержки</td></tr><tr class="me"><td class="n">3</td><td>Команда есть, полного набора компетенций нет, но есть внешняя поддержка (менторы, эксперты)</td></tr><tr><td class="n">4</td><td>Полный набор компетенций (технология + коммерциализация) и внешняя поддержка</td></tr><tr><td class="n">5</td><td>Элементы корпоративной структуры: отделы продаж, финансов, производства</td></tr><tr><td class="n">6</td><td>Управление у наёмных профессиональных менеджеров</td></tr><tr><td class="n">7</td><td>Полная система корпоративного управления: совет директоров с независимыми членами, комитет по аудиту</td></tr></tbody></table></section>
+<section class="full"><h2><i>6</i>История оценок</h2>
+<table><thead><tr><th>Дата</th><th>Изменение</th><th>Причина</th></tr></thead><tbody>
+<tr><td>22.12.2026</td><td>Первая оценка для заявки на статус МТК: TRL 7, MRL 4, IRL 3, CRL 3</td><td>Заполнение черновика в АС Фонд-М. MRL сначала предлагали 5 за факт первых продаж, пересмотрели на 4: параметры спроса не подтверждены.</td></tr>
+</tbody></table>
+<div class="note">При каждом пересмотре добавляем строку сюда и меняем сводку. Источники: методики ФСИ (.docx) в папке «Гранты / Гранты - Проработка / 20261216 ФСИ МТК / Документы фонда», справочник «Знания / Формы заявок / Уровни готовности — TRL, MRL, IRL, CRL.md». Где применяем: <a href="../mtk-podacha/">получение статуса МТК</a>.</div></section>
+</div>
+<footer>Обновлено 22.12.2026</footer>
+</div></body></html>
