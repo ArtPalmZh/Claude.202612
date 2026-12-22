@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Нейроблум · Конкуренты</title><link rel="icon" href="../assets/favicon.png"><link rel="apple-touch-icon" href="../assets/logo.png">
+<style>
+:root{--bg:#f3f0fb;--card:#fff;--ink:#1d2330;--muted:#6b7280;--line:#e6e1f3;--acc:#5b3fc4}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+.w{max-width:1300px;margin:0 auto;padding:28px 20px 60px}
+.crumbs{font-size:14px;color:var(--muted);margin-bottom:14px}.crumbs a{color:var(--acc);text-decoration:none}
+.top{display:flex;gap:16px;align-items:center;margin-bottom:22px}.top img{width:72px;height:72px;border-radius:16px;background:#fff}
+h1{font-size:28px;margin:0}.sub{color:var(--muted)}
+h2{font-size:15px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin:26px 0 8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+a.tile{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;color:var(--ink);text-decoration:none;transition:.15s}
+a.tile:hover{border-color:var(--acc);box-shadow:0 4px 14px rgba(91,63,196,.12)}
+a.tile b{display:block;font-size:17px;color:var(--acc);margin-bottom:4px}a.tile span{color:var(--muted);font-size:13.5px}
+.soon{background:transparent;border:1px dashed var(--line);border-radius:14px;padding:16px 18px;color:var(--muted);font-size:14px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px;position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:5}
+.filters button{font:600 14px/1 inherit;font-family:inherit;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.filters button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.hide{display:none!important}
+footer{color:var(--muted);font-size:12.5px;margin-top:30px}
+.tbl{background:#fff;border:1px solid var(--line);border-radius:14px;overflow-x:auto}
+table{width:100%;min-width:860px;border-collapse:collapse;font-size:14.5px}
+th{background:#e8edfb;font-weight:700;text-align:left;border-bottom:2px solid #2f5bd3;padding:11px 12px}
+td{padding:11px 12px;border-top:1px solid var(--line);vertical-align:top}
+tr.r{cursor:pointer}tr.r:hover td{background:#f8f6fe}
+tr.g td{background:#f3f0fb;font-weight:700;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.04em;padding:8px 12px}
+tr.me td{background:#f0faf4;font-weight:600}
+td a{color:var(--acc)}td.n{min-width:240px}td.n a{font-weight:700;font-size:16px;text-decoration:none}td.n a:hover{text-decoration:underline}
+small{display:block;color:var(--muted);font-size:13px;font-weight:400;line-height:1.4;margin-top:2px}
+.note{color:var(--muted);font-size:13.5px;margin-top:14px}
+</style></head>
+<body><div class="w">
+<div class="crumbs"><a href="../">Нейроблум</a> › Конкуренты</div>
+<div class="top"><img src="../assets/logo.png" alt=""><div><h1>Конкуренты</h1><div class="sub">Тренажёры для мозга в России и мире. Нажмите на строку, чтобы открыть карточку</div></div></div>
+<div class="filters" role="group" aria-label="Фильтр"><button data-f="all" class="on">Все</button><button data-f="ru">Российские</button><button data-f="for">Зарубежные</button><button data-f="near">Смежные</button></div>
+<div class="tbl"><table>
+<thead><tr><th>Название</th><th>Страна</th><th>Цена за месяц</th><th>Цена за год</th><th>Язык</th><th>Сайт</th></tr></thead>
+<tbody>
+<tr class="me"><td class="n">Нейроблум<small>для сравнения</small></td><td>Россия</td><td>499 ₽</td><td>годового тарифа нет</td><td>русский</td><td><a href="https://neurobloom.ru/" target="_blank" rel="noopener">neurobloom.ru</a></td></tr>
+<tr class="g" data-g="ru"><td colspan="6">Российские</td></tr>
+<tr class="r" data-g="ru" data-h="wikium/"><td class="n"><a href="wikium/">Викиум</a><small>Ближайший российский конкурент: русский язык, рубли, похожий набор функций</small></td><td>Россия</td><td>890 ₽</td><td>5 990 ₽</td><td>русский</td><td><a href="https://wikium.ru/" target="_blank" rel="noopener">wikium.ru</a></td></tr>
+<tr class="r" data-g="ru" data-h="brainapps/"><td class="n"><a href="brainapps/">BrainApps (БрейнАппс)</a><small>Второй прямой российский конкурент, самый дешёвый по цене за год</small></td><td>Россия</td><td>690 ₽</td><td>1 290 ₽ по акции (без акции 1 690 ₽)</td><td>русский, английский</td><td><a href="https://brainapps.ru/" target="_blank" rel="noopener">brainapps.ru</a></td></tr>
+<tr class="g" data-g="for"><td colspan="6">Зарубежные</td></tr>
+<tr class="r" data-g="for" data-h="neuronation/"><td class="n"><a href="neuronation/">NeuroNation</a><small>Зарубежный сервис на русском языке с сильными научными партнёрами</small></td><td>Германия</td><td>449 ₽ в App Store</td><td>1 590 ₽ в App Store</td><td>русский и ещё 12</td><td><a href="https://www.neuronation.com/?lang=ru" target="_blank" rel="noopener">neuronation.com</a></td></tr>
+<tr class="r" data-g="for" data-h="brainhq/"><td class="n"><a href="brainhq/">BrainHQ</a><small>Самая сильная доказательная база на рынке</small></td><td>США</td><td>14 $</td><td>96 $</td><td>русский (частично)</td><td><a href="https://ru.brainhq.com/" target="_blank" rel="noopener">ru.brainhq.com</a></td></tr>
+<tr class="r" data-g="for" data-h="cognifit/"><td class="n"><a href="cognifit/">CogniFit</a><small>Инструмент на стыке приложения и диагностики для специалистов</small></td><td>США, разработка из Израиля</td><td>19,99 $</td><td>119,99 $</td><td>русский и другие</td><td><a href="https://www.cognifit.com/ru" target="_blank" rel="noopener">cognifit.com/ru</a></td></tr>
+<tr class="r" data-g="for" data-h="lumosity/"><td class="n"><a href="lumosity/">Lumosity</a><small>Самый массовый сервис в мире, без русского языка</small></td><td>США</td><td>11,99 $</td><td>59,99 $</td><td>русского нет</td><td><a href="https://www.lumosity.com/en/" target="_blank" rel="noopener">lumosity.com</a></td></tr>
+<tr class="r" data-g="for" data-h="peak/"><td class="n"><a href="peak/">Peak</a><small>Популярное приложение с короткими тренировками, на английском</small></td><td>Великобритания</td><td>около 9 $ (по обзору)</td><td>около 35 $ (по обзору)</td><td>русского нет</td><td><a href="https://www.peak.net/" target="_blank" rel="noopener">peak.net</a></td></tr>
+<tr class="r" data-g="for" data-h="elevate/"><td class="n"><a href="elevate/">Elevate</a><small>Тренирует речь, чтение и счёт на английском языке</small></td><td>США</td><td>около 10 $ (по обзору)</td><td>40–50 $ (по обзорам)</td><td>только английский</td><td><a href="https://elevateapp.com/" target="_blank" rel="noopener">elevateapp.com</a></td></tr>
+<tr class="r" data-g="for" data-h="impulse/"><td class="n"><a href="impulse/">Impulse</a><small>Массовое приложение с играми и тестами IQ, в российском App Store недоступно</small></td><td>не указана (GMRD Apps Limited)</td><td>срок у цен не подписан, от 6,99 $</td><td>29,49 $ по акции</td><td>русского нет</td><td><a href="https://apps.apple.com/us/app/1451295827" target="_blank" rel="noopener">App Store США</a></td></tr>
+<tr class="r" data-g="for" data-h="b-trainika/"><td class="n"><a href="b-trainika/">Битрейника</a><small>Тренажёры в виде ролевой игры</small></td><td>не указана, цены в гривнах</td><td>7,5 € (по обзору)</td><td>22 € (по обзору)</td><td>русский, украинский, английский</td><td><a href="https://b-trainika.com/ru" target="_blank" rel="noopener">b-trainika.com</a></td></tr>
+<tr class="g" data-g="near"><td colspan="6">Смежные</td></tr>
+<tr class="r" data-g="near" data-h="mosdolgoletie/"><td class="n"><a href="mosdolgoletie/">«Московское долголетие» и ФМБА</a><small>Городская программа с очными занятиями для москвичей 55+</small></td><td>Россия</td><td>не указана</td><td>не указана</td><td>русский</td><td><a href="https://after55.moscow/cognitive" target="_blank" rel="noopener">after55.moscow</a></td></tr>
+<tr class="r" data-g="near" data-h="neuronika/"><td class="n"><a href="neuronika/">Нейроника</a><small>Медицинская программа реабилитации для кабинета врача</small></td><td>Россия</td><td>не указана</td><td>не указана (лицензия от 1 года)</td><td>русский</td><td><a href="https://neuronika.ru/" target="_blank" rel="noopener">neuronika.ru</a></td></tr>
+<tr class="r" data-g="near" data-h="4brain/"><td class="n"><a href="4brain/">4brain</a><small>Курсы по гибким навыкам, тренажёры только дополнение</small></td><td>Россия</td><td>4 990 ₽ (по обзору)</td><td>14 990 ₽</td><td>русский</td><td><a href="https://4brain.ru/" target="_blank" rel="noopener">4brain.ru</a></td></tr>
+<tr class="r" data-g="near" data-h="logiclike/"><td class="n"><a href="logiclike/">ЛогикЛайк</a><small>Логика и мышление для детей</small></td><td>не указана (Massiana LTD)</td><td>499 ₽ (по обзору)</td><td>не указана (полгода 3 730 ₽ по обзору)</td><td>русский</td><td><a href="https://logiclike.com/ru" target="_blank" rel="noopener">logiclike.com</a></td></tr>
+<tr class="r" data-g="near" data-h="brainexer/"><td class="n"><a href="brainexer/">BrainExer</a><small>Бесплатные тренажёры без регистрации</small></td><td>не указана</td><td>бесплатно (по обзору)</td><td>бесплатно (по обзору)</td><td>русский</td><td><a href="https://ru.brainexer.com/" target="_blank" rel="noopener">ru.brainexer.com</a></td></tr>
+</tbody></table></div>
+<div class="note">Цены проверены 22.12.2026. Пометка «по обзору» значит, что на официальной странице цену увидеть не удалось. Смежные сервисы решают похожую задачу, но для другой аудитории или в другом формате.<br>Без карточек: «Мнемоника», «Числобой» и cepia.ru встретились только в обзорах, brainimprove.ru не открылся.</div>
+<footer>Обновлено 22.12.2026</footer>
+<script>
+(function(){
+var b=document.querySelectorAll('.filters button');
+b.forEach(function(x){x.addEventListener('click',function(){
+  b.forEach(function(y){y.classList.toggle('on',y===x)});
+  document.querySelectorAll('tr[data-g]').forEach(function(t){t.classList.toggle('hide',x.dataset.f!=='all'&&t.dataset.g!==x.dataset.f)});
+})});
+document.querySelectorAll('tr.r').forEach(function(t){t.addEventListener('click',function(e){if(!e.target.closest('a'))location.href=t.dataset.h})});
+})();
+</script>
+</div></body></html>
