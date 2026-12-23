@@ -19,15 +19,17 @@ a.tile b{display:block;font-size:17px;color:var(--acc);margin-bottom:4px}a.tile 
 .filters button.on{background:var(--acc);border-color:var(--acc);color:#fff}
 .hide{display:none!important}
 footer{color:var(--muted);font-size:12.5px;margin-top:30px}
+a.tile b .star{color:#d4a106;font-size:16px}
+a.tile[data-tags~="fav"]{border-color:#e9c46a}
 </style></head>
 <body><div class="w">
 <div class="crumbs"><a href="../">Нейроблум</a> › Гранты</div>
 <div class="top"><img src="../assets/logo.png" alt=""><div><h1>Гранты</h1><div class="sub">Конкурсы, статусы и программы поддержки для Нейроблум</div></div></div>
 <div class="filters" role="group" aria-label="Фильтр">
-<button data-f="all" class="on">Все</button><button data-f="fsi">ФСИ</button><button data-f="sk">Сколково</button><button data-f="mik">МИК</button>
+<button data-f="all" class="on">Все</button><button data-f="fav">★ Перспективные</button><button data-f="fsi">ФСИ</button><button data-f="sk">Сколково</button><button data-f="mik">МИК</button>
 </div>
 <h2>Конкурсы и гранты</h2><div class="tiles">
-<a class="tile" data-tags="fsi" href="start-1/"><b>ФСИ — «Старт-1»</b><span>Фонд содействия инновациям · до 5 млн ₽ · главный кандидат</span></a>
+<a class="tile" data-tags="fsi fav" href="start-1/"><b><span class="star">★</span> ФСИ — «Старт-1»</b><span>Фонд содействия инновациям · до 5 млн ₽ · главный кандидат</span></a>
 <a class="tile" data-tags="fsi" href="start-ii-1/"><b>ФСИ — «Старт-ИИ-1»</b><span>до 5 млн ₽ · только для ИИ-проектов</span></a>
 <a class="tile" data-tags="fsi" href="start-ct-1/"><b>ФСИ — «Старт-ЦТ-1»</b><span>до 5 млн ₽ · замена зарубежного отраслевого ПО</span></a>
 <a class="tile" data-tags="rnf" href="rnf/"><b>РНФ — основной цикл</b><span>Российский научный фонд · до 1,5 млн ₽/год · малые научные группы</span></a>
@@ -35,9 +37,9 @@ footer{color:var(--muted);font-size:12.5px;margin-top:30px}
 <h2>Статусы и экосистемы</h2><div class="tiles">
 <a class="tile" data-tags="mik" href="mik-pilot/"><b>МИК — грант на пилотирование</b><span>до 2 млн ₽ · статьи расходов · путь через Реестр стартапов · задачи и статус</span></a>
 <a class="tile" data-tags="mik" href="mik-granty/"><b>МИК — все гранты</b><span>15 денежных мер: пилот, обучение, «Новатор», патенты, экспорт, займы МВФ</span></a>
-<a class="tile" data-tags="mik" href="mik-angel/"><b>МИК — бизнес-ангелы</b><span>инвестору 20–50 % вложений, до 10 млн ₽ · условия, НДФЛ, МВФ, расчёт</span></a>
+<a class="tile" data-tags="mik fav" href="mik-angel/"><b><span class="star">★</span> МИК — бизнес-ангелы</b><span>инвестору 20–50 % вложений, до 10 млн ₽ · условия, НДФЛ, МВФ, расчёт</span></a>
 <a class="tile" data-tags="sk" href="sk-granty/"><b>Сколково — все гранты</b><span>микрогранты, минигранты, возмещение инвестиций · что подходит нам</span></a>
-<a class="tile" data-tags="sk" href="sk-angel/"><b>Сколково — бизнес-ангелы</b><span>инвестору до 50 %, до 20 млн ₽ возмещения · нужны Сколково + МТК · сравнение с МИК</span></a>
+<a class="tile" data-tags="sk fav" href="sk-angel/"><b><span class="star">★</span> Сколково — бизнес-ангелы</b><span>инвестору до 50 %, до 20 млн ₽ возмещения · нужны Сколково + МТК · сравнение с МИК</span></a>
 <a class="tile" data-tags="mik" href="mik-klaster/"><b>МИК — статус участника</b><span>обзор кластера: что даёт статус · реестр стартапов · грант на пилот · Yandex Cloud Boost</span></a>
 <a class="tile" data-tags="sk" href="skolkovo/"><b>Сколково — статус участника</b><span>льготы 10 лет · микрогранты</span></a>
 <a class="tile" data-tags="sk" href="sk-servisy/"><b>Сколково — сервисы</b><span>все 46 услуг services.sk.ru: что нам подходит</span></a>
@@ -53,7 +55,7 @@ footer{color:var(--muted);font-size:12.5px;margin-top:30px}
 <a class="tile" data-tags="" href="slovar/"><b>Словарь терминов</b><span>УГТ, МТК, РИД, акселератор, питч и другие</span></a>
 <a class="tile" data-tags="sk" href="skolkovo-vs-it/"><b>Сколково — или ИТ-аккредитация при АУСН</b><span>сравнение режимов · черновик для бухгалтера</span></a>
 </div>
-<footer>Обновлено 21.12.2026</footer>
+<footer>Обновлено 23.12.2026</footer>
 <script>
 (function(){
 var btns=document.querySelectorAll('.filters button');
@@ -71,7 +73,7 @@ function apply(f){
   if(f==='all') history.replaceState(null,'',location.pathname); else history.replaceState(null,'','#'+f);
 }
 btns.forEach(function(b){b.addEventListener('click',function(){apply(b.dataset.f)})});
-var h=location.hash.slice(1); apply(['fsi','sk','mik'].indexOf(h)>=0?h:'all');
+var h=location.hash.slice(1); apply(['fav','fsi','sk','mik'].indexOf(h)>=0?h:'all');
 })();
 </script>
 </div></body></html>
